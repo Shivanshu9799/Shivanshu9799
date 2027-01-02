@@ -10,7 +10,7 @@
   <img alt="Segmenting stroke lesions on CTP perfusion maps. Predicting gene expression from H&E slides. Parsing messy healthcare documents. Mapping dialect symptoms to SNOMED CT." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=6B4C9A&width=620&height=36&vCenter=true&lines=Segmenting+stroke+lesions+on+CTP+perfusion+maps;Predicting+gene+expression+from+H%26E+slides;Parsing+messy+healthcare+documents;Mapping+dialect+symptoms+to+SNOMED+CT">
 </picture>
 
-Final-year B.Tech, Biochemical Engineering & Biotechnology at **IIT Delhi** (2023–2027) · CGPA 8.44 · Department Rank 3 (top 5% of 70+)
+B.Tech, Biochemical Engineering & Biotechnology at **IIT Delhi**, completed early · CGPA 8.42 · Department Rank 3 (top 5% of 70+)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6B4C9A?style=flat-square&logo=githubpages&logoColor=white)](https://shivanshu9799.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/shivanshu-agrawal-0b47711b6/) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivanshu.iitd2027@gmail.com)
 
@@ -18,10 +18,10 @@ Final-year B.Tech, Biochemical Engineering & Biotechnology at **IIT Delhi** (202
 
 ### Now
 
-- 🔬 Distilling spatial-transcriptomics models small enough to actually deploy (IIT Delhi, Prof. Ishaan Gupta)
+- 🔬 Finished my B.Tech thesis on compact models for spatial gene expression (Fungel, Functional Genomics Lab, IIT Delhi, Prof. Ishaan Gupta)
 - 🧠 StrokeSeg-xAI manuscript under review; oral presentation at NBRCOM, AIIMS Jodhpur
-- 🌏 Research Intern @ UNSW Sydney: AI + thermal imaging for pressure-injury staging
-- 🏥 Building Lakshan: an AI clinical scribe for Indian healthcare
+- 🌏 Research Assistant @ UNSW Sydney, May–Dec 2026: AI + thermal imaging for pressure-injury staging
+- 🏥 Built Lakshan for the Gnani hackathon: a clinical scribe using Gnani's voice AI models
 
 <img src="assets/divider.svg" width="100%" height="2" alt="">
 
@@ -48,24 +48,24 @@ Explainable ischemic stroke lesion segmentation on ISLES 2018 CTP maps, built fo
 </td>
 <td valign="top" width="34%">
 
-**Lightweight H&E → Spatial Gene Expression**
+**Compact Models for H&E → Spatial Gene Expression** (May–Dec 2026)
 
-Predicting spatial gene expression from H&E slides with models small enough to deploy.
+My B.Tech thesis: moving what large foundation models know into networks small enough to train and run locally.
 
-**0.463 vs 0.435** cell-wise PCC for TinyGPQ (~315k params) with DeepSpot-M distilled into it. Reproduced TinyH2GNet on HEST-1k HER2 at 0.462 vs the paper's 0.463: a 38× smaller model loses only ~0.04 PCC. Replicating HINGE (CVPR 2026) with the CellFM foundation model.
+**0.0956 → 0.1175** gene-wise correlation on HER2 breast cancer for TinyGPQ (~0.31M parameters) over the small-model baseline. Teaching it how genes move together helped more than changing the image encoder.
 
-![HEST-1k](https://img.shields.io/badge/HEST--1k-E07BA8?style=flat-square) ![TinyH2GNet](https://img.shields.io/badge/TinyH2GNet-6B4C9A?style=flat-square) ![TinyGPQ](https://img.shields.io/badge/TinyGPQ-6B4C9A?style=flat-square) ![DeepSpot-M](https://img.shields.io/badge/DeepSpot--M-6B4C9A?style=flat-square) ![HINGE](https://img.shields.io/badge/HINGE-6B4C9A?style=flat-square) ![CellFM](https://img.shields.io/badge/CellFM-6B4C9A?style=flat-square)
+![HEST-1k](https://img.shields.io/badge/HEST--1k-E07BA8?style=flat-square) ![TinyH2GNet](https://img.shields.io/badge/TinyH2GNet-6B4C9A?style=flat-square) ![TinyGPQ](https://img.shields.io/badge/TinyGPQ-6B4C9A?style=flat-square) ![DeepSpot-M](https://img.shields.io/badge/DeepSpot--M-6B4C9A?style=flat-square)
 
-<sub>IIT Delhi, Prof. Ishaan Gupta · Code: [BTP](https://github.com/Shivanshu9799/BTP)</sub>
+<sub>Fungel (Functional Genomics Lab), IIT Delhi · Prof. Ishaan Gupta</sub>
 
 </td>
 <td valign="top" width="33%">
 
-**Thermal-imaging AI for Pressure Injury** (UNSW Sydney)
+**Thermal-imaging AI for Pressure Injury** (UNSW Sydney, May–Dec 2026)
 
-PRISMA-ScR review across 77 screened records, with Mask R-CNN / CapsNet / ConvNeXt benchmarked for staging.
+As a Research Assistant, I ran a PRISMA-ScR scoping review: 77 records screened, comparing published results for Mask R-CNN, CapsNet and ConvNeXt.
 
-**92–95% staging accuracy, AUC up to 0.98**, and 3 systematic gaps in the literature
+Published models report 92–95% staging accuracy. The review found **3 recurring gaps**: single-cohort bias, missing multimodal features and no prospective validation.
 
 ![PRISMA-ScR](https://img.shields.io/badge/PRISMA--ScR-E07BA8?style=flat-square) ![Mask R-CNN](https://img.shields.io/badge/Mask_R--CNN-6B4C9A?style=flat-square) ![CapsNet](https://img.shields.io/badge/CapsNet-6B4C9A?style=flat-square) ![ConvNeXt](https://img.shields.io/badge/ConvNeXt-6B4C9A?style=flat-square)
 
@@ -80,7 +80,7 @@ PRISMA-ScR review across 77 screened records, with Mask R-CNN / CapsNet / ConvNe
 <tr>
 <td valign="top" width="50%">
 
-**Rasyn AI: Healthcare Document Layout** (Aug–Sep 2026)
+**Rasyn AI: Healthcare Document Layout** (Applied AI Intern, May–Oct 2026)
 
 Synthetic-data pipeline with pseudo-labels from PP-DocLayout / DocLayout-YOLO and a self-hosted Qwen2.5-VL. **DocGrammar**: declarative per-document schemas that derive reading-order ground truth, plus an XY-Cut difficulty controller. A geometry-aware layout metric. SFT of DocLayout-v3.
 
@@ -91,13 +91,13 @@ Synthetic-data pipeline with pseudo-labels from PP-DocLayout / DocLayout-YOLO an
 </td>
 <td valign="top" width="50%">
 
-**Vagus Labs**
+**Lakshan** (Gnani hackathon)
 
-AI clinical scribe with a context layer that maps dialect-level symptoms to **SNOMED CT** (multilingual embeddings, graph-based concept expansion, schema-constrained generation). ABDM/ABHA integration, **FHIR R4** bundles, and a doctor dashboard where one-click corrections feed back into the dialect lexicon.
+A clinical scribe that listens to patients describe symptoms in their own dialect, maps them to **SNOMED CT** and outputs **FHIR R4** records. Doctors can correct it. Built with Gnani's voice AI models.
 
-![SNOMED CT](https://img.shields.io/badge/SNOMED_CT-E07BA8?style=flat-square) ![FHIR R4](https://img.shields.io/badge/FHIR_R4-E07BA8?style=flat-square) ![ABDM/ABHA](https://img.shields.io/badge/ABDM%2FABHA-E07BA8?style=flat-square)
+![SNOMED CT](https://img.shields.io/badge/SNOMED_CT-E07BA8?style=flat-square) ![FHIR R4](https://img.shields.io/badge/FHIR_R4-E07BA8?style=flat-square)
 
-<sub>Private · in development</sub>
+<sub>Built for the Gnani hackathon</sub>
 
 </td>
 </tr>
